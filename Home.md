@@ -111,7 +111,7 @@ PacBio reads were assembled using CANU. Assembly quality was evaluated using QUA
 
 The largest contig, tig00000001, was chromosome-sized and likely represented most of the E745 chromosome. This was later supported by synteny analysis against the published chromosome reference CP014529. Several smaller contigs were later identified as plasmid-associated sequences.
 
-![Figure 1. Assembly N50 comparison](plots/Figure_01_Assembly_N50_Comparison.png)
+![Figure 1. Assembly N50 comparison](https://raw.githubusercontent.com/Sivanidarla/E_faecium_Genome_Analysis/main/plots/Figure_01_Assembly_N50_Comparison.png)
 
 # Comparative Assembly Analysis
 
@@ -129,7 +129,7 @@ Three assemblies were compared to evaluate the effect of sequencing strategy on 
 
 The Illumina-only assembly was substantially more fragmented than assemblies incorporating long-read data. The hybrid assembly improved contiguity, but the PacBio assembly produced the best overall result, including the highest N50 and largest contig size. These findings support the expected advantages of long-read sequencing for plasmid-rich bacterial genomes _(Wick et al., 2017)_.
 
-![Figure 2. Assembly contig comparison](plots/Figure_02_Assembly_Contig_Comparison.png)
+![Figure 2. Assembly contig comparison](https://raw.githubusercontent.com/Sivanidarla/E_faecium_Genome_Analysis/main/plots/Figure_02_Assembly_Contig_Comparison.png)
 
 # Synteny Analysis
 
@@ -139,7 +139,7 @@ The resulting alignment showed strong large-scale similarity between the assembl
 
 No major large-scale rearrangements were observed. This supported the structural quality of the PacBio assembly beyond basic assembly statistics.
 
-![Figure 3. Synteny between E745 reference chromosome and assembled chromosome contig](plots/Figure_03_Genome_Synteny_E745_vs_Assembly.png)
+![Figure 3. Synteny between E745 reference chromosome and assembled chromosome contig](https://raw.githubusercontent.com/Sivanidarla/E_faecium_Genome_Analysis/main/plots/Figure_03_Genome_Synteny_E745_vs_Assembly.png)
 
 # Genome Annotation
 
@@ -249,11 +249,11 @@ A total of 1,195 genes passed the significance threshold of adjusted p-value < 0
 
 The PCA plot showed clear clustering by growth condition, indicating strong transcriptomic differences between serum and BHI conditions.
 
-![Figure 4. RNA-seq PCA plot](plots/Figure_04_RNAseq_PCA_BHI_vs_HSerum.png)
+![Figure 4. RNA-seq PCA plot](https://raw.githubusercontent.com/Sivanidarla/E_faecium_Genome_Analysis/main/plots/Figure_04_RNAseq_PCA_BHI_vs_HSerum.png)
 
 The volcano plot showed widespread differential expression across the genome, supporting the conclusion that *E. faecium* undergoes extensive transcriptional adaptation during serum growth.
 
-![Figure 5. RNA-seq volcano plot](plots/Figure_05_RNAseq_Volcano_BHI_vs_HSerum.png)
+![Figure 5. RNA-seq volcano plot](https://raw.githubusercontent.com/Sivanidarla/E_faecium_Genome_Analysis/main/plots/Figure_05_RNAseq_Volcano_BHI_vs_HSerum.png)
 
 # Tn-seq Fitness Analysis
 
@@ -290,9 +290,9 @@ Initial RPKM analysis showed reduced insertion abundance in serum for most targe
 
 Most genes showed reduced insertion complexity in HSerum compared with BHI, particularly *purD*, *purL*, *purQ*, *purC*, *pyrF*, and *pyrK_2*. The *purH* result was interpreted cautiously because amplification bias affected the insertion counts.
 
-![Figure 6. Tn-seq RPKM comparison](plots/Figure_06_TnSeq_RPKM_BHI_vs_HSerum.png)
+![Figure 6. Tn-seq RPKM comparison](https://raw.githubusercontent.com/Sivanidarla/E_faecium_Genome_Analysis/main/plots/Figure_06_TnSeq_RPKM_BHI_vs_HSerum.png)
 
-![Figure 7. Tn-seq unique insertion-site comparison](plots/Figure_07_TnSeq_UniqueInsertionSites_BHI_vs_HSerum.png)
+![Figure 7. Tn-seq unique insertion-site comparison](https://raw.githubusercontent.com/Sivanidarla/E_faecium_Genome_Analysis/main/plots/Figure_07_TnSeq_UniqueInsertionSites_BHI_vs_HSerum.png)
 
 Overall, the Tn-seq results broadly supported the conclusion from _Zhang et al. (2017)_ that de novo nucleotide biosynthesis contributes to *E. faecium* fitness during serum-associated growth.
 
