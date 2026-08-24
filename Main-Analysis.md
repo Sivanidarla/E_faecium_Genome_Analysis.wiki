@@ -17,23 +17,6 @@ The largest contig, tig00000001, was chromosome-sized and likely represented mos
 
 ![Figure 1. Assembly N50 comparison](https://raw.githubusercontent.com/Sivanidarla/E_faecium_Genome_Analysis/main/plots/Figure_01_Assembly_N50_Comparison.png)
 
-# Comparative Assembly Analysis
-
-Three assemblies were compared to evaluate the effect of sequencing strategy on assembly quality:
-
-- PacBio CANU assembly
-- Illumina-only SPAdes assembly
-- Hybrid Nanopore + Illumina SPAdes assembly
-
-| Assembly Type | Contigs | Largest Contig (bp) | N50 (bp) | Total Length (bp) |
-|---|---|---|---|---|
-| PacBio CANU | 10 | 2,762,475 | 2,762,475 | 3,115,034 |
-| Hybrid Nanopore + Illumina | 16 | 840,748 | 488,217 | 3,134,737 |
-| Illumina-only | 204 | 114,283 | 49,306 | 2,928,069 |
-
-The Illumina-only assembly was substantially more fragmented than assemblies incorporating long-read data. The hybrid assembly improved contiguity, but the PacBio assembly produced the best overall result, including the highest N50 and largest contig size. These findings support the expected advantages of long-read sequencing for plasmid-rich bacterial genomes _(Wick et al., 2017)_.
-
-![Figure 2. Assembly contig comparison](https://raw.githubusercontent.com/Sivanidarla/E_faecium_Genome_Analysis/main/plots/Figure_02_Assembly_Contig_Comparison.png)
 
 # Synteny Analysis
 
