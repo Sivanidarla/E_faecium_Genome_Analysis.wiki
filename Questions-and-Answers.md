@@ -12,7 +12,7 @@ The overall read quality was sufficient for downstream analysis. FastQC showed s
 
 The FastQC fails can be caused by adapter contamination, duplicated reads, low-quality bases near the ends of reads, or biased sequence composition. These issues can affect mapping, assembly quality, and differential expression analysis if they are not corrected. Trimming and quality filtering help reduce these problems before downstream analyses.
 
-****Reads preprocessing****
+### ****Reads preprocessing****
 
 **3\. How many reads have been discarded after trimming?**
 
@@ -37,7 +37,7 @@ The read quality improved after trimming and the cleaned reads were suitable for
 
 The reads were trimmed using leading (3), trailing (3), and slidingwindow (4:15). The leading and trailing thresholds of Q3 were used to remove low-quality bases from the ends of the reads. The slidingwindow setting was used to trim regions where the average quality of a 4-base window fell below Q15. These thresholds were used to remove low-quality sequence while retaining sufficient read length for downstream mapping.
 
-****Genome and Metagenome Assembly****
+### ****Genome and Metagenome Assembly****
 
 **7\. What information can you get from the plots and reports given by the assembler (if you get any)?**
 
@@ -63,7 +63,7 @@ K-mers are DNA sequences of length k that are used to construct the assembly gra
 
 Read correction attempts to identify and fix sequencing errors before assembly. This improves overlap detection between reads and reduces assembly errors, especially for long-read sequencing data that have higher raw error rates.
 
-****Assembly evaluation****
+### ****Assembly evaluation****
 
 **13\. How does your assembly compare with the reference assembly? What could have caused the differences?**
 
@@ -73,7 +73,7 @@ The published E745 genome contains a 2,765,010 bp chromosome and six plasmids. T
 
 The public assembly is more complete and polished because it contains a fully closed chromosome and plasmids. However, the PacBio Canu assembly still showed high continuity and was suitable for downstream analyses such as annotation, AMR detection, and RNA-seq mapping.
 
-****Annotation****
+### ****Annotation****
 
 **15\. What types of features are detected by the software? Would you trust the prediction of some features over others and why?**
 
@@ -91,7 +91,7 @@ The annotation detected 3093 CDS features, 70 tRNA genes, and 1 tmRNA gene. The 
 
 1361 genes were annotated as hypothetical proteins. These are predicted protein-coding genes for which no reliable functional annotation could be assigned by the annotation databases used by Prokka. Further characterization could be performed using additional protein databases, BLAST searches, protein-domain analysis, and comparative genomics.
 
-****Mapping****
+### ****Mapping****
 
 **19\. What percentage of your reads map back to your contigs? Why do you think that is?**
 
@@ -105,7 +105,7 @@ Coverage differences mainly reflect differences in gene expression levels becaus
 
 No major differences were observed between replicates. The mapping percentages were very similar across all samples, and the PCA plot showed that samples grouped mainly according to growth condition.
 
-****Read counting****
+### ****Read counting****
 
 **22\. What is the distribution of the counts per gene (plot a histogram of read counts per gene)? Are most genes expressed? How many counts would indicate that a gene is expressed?**
 
@@ -113,7 +113,7 @@ The read-count distribution was right-skewed, with many genes showing relatively
 
 ![Gene count histogram](https://raw.githubusercontent.com/Sivanidarla/E_faecium_Genome_Analysis/main/Figures/gene_count_histogram.png)
 
-****Expression analyses****
+### ****Expression analyses****
 
 **23\. If your expression results differ from those in the published article, why could it be?**
 
