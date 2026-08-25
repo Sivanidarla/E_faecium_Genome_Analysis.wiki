@@ -85,7 +85,7 @@ Annotation quality can be evaluated by comparing the results with published anno
 
 **17\. How many features of each kind are detected in your contigs? Do you detect the same number of features as the authors? How do they differ?**
 
-The annotation detected 3093 CDS features, 70 tRNA genes, and 1 tmRNA gene. The published study reported similar numbers, although the values were not exactly identical. Small differences may be caused by assembly completeness, annotation software versions, and database differences.
+The annotation detected 3,093 CDS features, 70 tRNA genes, and 1 tmRNA gene. Zhang et al. (2017) reported 3,095 predicted coding sequences across the chromosome and plasmids of E745. Therefore, this analysis detected two fewer CDS than the published genome. The small difference may be related to differences in the genome assembly and annotation workflow.
 
 **18\. How many genes are annotated as 'hypothetical protein'? Why is that so? How would you tackle that problem?**
 
