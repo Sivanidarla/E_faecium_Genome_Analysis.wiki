@@ -155,7 +155,7 @@ The PacBio Canu assembly was the most suitable for downstream analyses because i
 
 **3\. Which assembly do you think is more accurate?**
 
-The hybrid assembly is likely more accurate at the base level because it combines long reads with high-quality Illumina reads. However, the PacBio Canu assembly showed the best continuity and was more useful for genome-scale analyses.
+Based on the available assembly statistics, the PacBio CANU assembly was the most contiguous, with the lowest contig count and the highest N50. However, these statistics do not directly measure base-level sequence accuracy.
 
 **4\. Compare total assembly length to known/expected genome size.**
 
@@ -198,7 +198,7 @@ The E745 plasmid hit for tig00000005 had accession number CP014531. The percenta
 
 **1\. How many antibiotics is the strain predicted to be resistant to? And sensitive?**
 
-Resistance determinants were detected for 12 antibiotics: tobramycin, dibekacin, gentamicin, sisomicin, netilmicin, erythromycin, telithromycin, quinupristin, pristinamycin IA, virginiamycin S, vancomycin, and teicoplanin. No acquired resistance genes were detected for beta-lactam, colistin, fosfomycin, fusidic acid, nitroimidazole, oxazolidinone, phenicol, fluoroquinolone, rifampicin, sulphonamide, tetracycline, trimethoprim, pseudomonic acid, and miscellaneous categories.
+The ResFinder/PointFinder phenotype analysis predicted resistance to 15 antimicrobials. A total of 76 antimicrobial entries were reported as “No resistance.” However, “No resistance” should not be interpreted as confirmed sensitivity, because the output states that it only means no resistance determinant represented in the databases was detected. Unknown or unimplemented resistance mechanisms could still be present.
 
 **2\. Which mutation in the gene gyrA confers resistance to nalidixic acid and ciprofloxacin? And in the gene parC?**
 
@@ -206,7 +206,7 @@ The mutation detected in gyrA was p.E87G, with nucleotide change GAG to GGG and 
 
 **3\. Which mapping method uses ResFinder?**
 
-ResFinder uses sequence alignment against known antimicrobial resistance gene databases. The assembled genome sequences are compared against reference resistance genes, and the matches are reported with identity and coverage values.
+ResFinder used BLAST-based sequence alignment for this analysis. The assembled genome was compared against reference resistance genes, while PointFinder used BLAST-based mapping to detect known resistance-associated chromosomal mutations.
 
 **4\. Why is it important to evaluate the antibiotic resistance potential of a bacterial strain?**
 
@@ -224,7 +224,7 @@ The goal of the Tn-seq analysis is to identify genes that are important for bact
 
 **3\. Which genes seem to be important for E. faecium to grow in human serum? Attach a plot that supports your conclusion, analyze it and explain briefly your workflow.**
 
-The genes purD, purL, purQ, purC, pyrF, and pyrK_2 appeared important for growth in human serum because they showed strongly reduced insertion counts and lower RPKM values in serum compared with BHI. For example, purD showed mean RPKM of 458.434 in BHI and 0 in HSerum, while purQ decreased from 1365.06 in BHI to 0.288 in HSerum. These genes are involved mainly in nucleotide biosynthesis pathways. 
+The genes purD, purL, purQ, purC, pyrF, and pyrK_2 appeared important for growth in human serum because they showed fewer unique insertion sites in HSerum than in BHI. Unique insertion-site counts were used for the main interpretation because read-abundance and RPKM values were affected by amplification at some insertion positions, especially for purH. The workflow involved extraction of genomic transposon-flanking tags, Bowtie2 mapping to the E745 assembly, assignment of insertions to the target genes, and comparison of insertion patterns between BHI and HSerum.
 
 ![TnSeq unique insertion sites: BHI vs HSerum](https://raw.githubusercontent.com/Sivanidarla/E_faecium_Genome_Analysis/main/plots/Figure_07_TnSeq_UniqueInsertionSites_BHI_vs_HSerum.png)
 
