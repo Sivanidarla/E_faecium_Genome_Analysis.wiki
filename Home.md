@@ -4,9 +4,13 @@
 
 This project reproduced and extended analyses from _Zhang et al. (2017)_, which investigated fitness determinants of vancomycin-resistant *Enterococcus faecium* E745 during growth in human serum. The project combined genome assembly, genome annotation, transcriptomics, antimicrobial resistance profiling, plasmid identification, and Tn-seq fitness analysis using datasets provided for the Genome Analysis course.
 
-The base workflow included PacBio genome assembly using CANU, assembly evaluation using QUAST, genome annotation using Prokka, synteny analysis against the published E745 reference genome, and RNA-seq differential expression analysis between BHI and serum growth conditions. Additional analyses included Illumina-only and hybrid assembly comparison, antimicrobial resistance analysis using ResFinder and BLAST, plasmid identification using PlasmidFinder and NCBI BLAST, and Tn-seq analysis targeting nucleotide biosynthesis genes.
+The base workflow included PacBio genome assembly using CANU, assembly evaluation using QUAST, genome annotation using Prokka, synteny analysis against the published E745 reference genome, and RNA-seq differential expression analysis between BHI and serum growth conditions. Additional analyses included Illumina-only and hybrid assembly comparison, antimicrobial resistance analysis using ResFinder and BLAST, plasmid identification using PlasmidFinder and NCBI BLAST, and Tn-seq analysis of genes associated with fitness during growth in human serum.
 
 The published *E. faecium* E745 genome from _Zhang et al. (2017)_ was used as the primary reference for comparison and interpretation. The chromosome reference sequence used for synteny analysis was CP014529.
+
+# Project Aim
+
+The aim of this project was to reproduce key genomic and transcriptomic analyses from Zhang et al. (2017) using the provided *Enterococcus faecium* E745 datasets and to evaluate the obtained results in relation to the published study. The project also investigated genome assembly performance, antimicrobial resistance, plasmid content, and genes associated with fitness during growth in human serum.
 
 # Background
 
@@ -93,3 +97,15 @@ analyses/
 The `code/` directory contained SLURM submission scripts and R scripts used during the analyses. The `logs/` directory stored standard output and error files generated during HPC jobs. The `plots/` directory contained figures used in the wiki and presentation.
 
 The largest storage usage came from RNA-seq BAM alignment files and Tn-seq intermediate mapping files. The `analyses/07_rnaseq_mapping/` directory used approximately 8.2 GB of storage, while the `analyses/14_tnseq_fitness/` directory used approximately 2.2 GB. Overall, the `analyses/` directory used approximately 12 GB of storage.
+
+# Wiki Navigation
+
+The project documentation is divided into the following pages:
+
+- [[Main Analysis]] – PacBio assembly, assembly evaluation, genome annotation, synteny analysis, RNA-seq quality control, trimming, mapping, read counting, and differential expression analysis.
+- [[Assembly Comparison]] – Comparison of PacBio, Illumina-only, and hybrid genome assemblies.
+- [[Antimicrobial Resistance Analysis]] – Identification and interpretation of antimicrobial resistance determinants.
+- [[Plasmid Identification]] – Identification and characterization of plasmid-associated contigs.
+- [[Tn-seq Fitness Analysis]] – Analysis of genes associated with fitness during growth in human serum.
+- [[Questions and Answers]] – Answers to the required grade 4 and grade 5 questions.
+- [[Limitations, Discussion and References]] – Overall interpretation, comparison with the published study, methodological limitations, and references.
