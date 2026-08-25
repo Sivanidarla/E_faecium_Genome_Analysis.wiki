@@ -102,10 +102,10 @@ The largest storage usage came from RNA-seq BAM alignment files and Tn-seq inter
 
 The project documentation is divided into the following pages:
 
-- [[Main Analysis]] – PacBio assembly, assembly evaluation, genome annotation, synteny analysis, RNA-seq quality control, trimming, mapping, read counting, and differential expression analysis.
-- [[Assembly Comparison]] – Comparison of PacBio, Illumina-only, and hybrid genome assemblies.
-- [[Antimicrobial Resistance Analysis]] – Identification and interpretation of antimicrobial resistance determinants.
-- [[Plasmid Identification]] – Identification and characterization of plasmid-associated contigs.
-- [[Tn-seq Fitness Analysis]] – Analysis of genes associated with fitness during growth in human serum.
+- [[Core Analyses]] – PacBio assembly, assembly evaluation, genome annotation, synteny analysis, RNA-seq quality control, trimming, mapping, read counting, and differential expression analysis.
+- [[1. Genome assembly with Nanopore and Illumina reads]] – Comparison of PacBio, Illumina-only, and hybrid genome assemblies.
+- [[2. Plasmid identification]] – Identification and interpretation of antimicrobial resistance determinants.
+- [[3. Antimicrobial Resistance Analysis]] – Identification and characterization of plasmid-associated contigs.
+- [[4. Tn‐seq Fitness Analysis]] – Analysis of genes associated with fitness during growth in human serum.
 - [[Questions and Answers]] – Answers to the required grade 4 and grade 5 questions.
-- [[Limitations, Discussion and References]] – Overall interpretation, comparison with the published study, methodological limitations, and references.
+- [[Discussion, Limitations & References]] – Overall interpretation, comparison with the published study, methodological limitations, and references.
